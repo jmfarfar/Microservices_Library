@@ -1,0 +1,6 @@
+@Servicios.api.Libreriaa_HostAddress = http://localhost:5246
+
+GET {{Servicios.api.Libreriaa_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
